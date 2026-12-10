@@ -64,7 +64,7 @@ const sections = [
         <span class="ln-title">{{ p.title }}</span>
         <nav class="ln-links" aria-label="本頁章節">
           <a v-for="s in sections" :key="s.id" :href="`#${s.id}`">{{ s.label }}</a>
-          <a v-if="links[0]" :href="links[0].href" target="_blank" rel="noopener" class="ln-cta">下載</a>
+          <a v-if="links[0]" :href="links[0].href" target="_blank" rel="noopener" class="ln-cta">{{ p.appStore || p.playStore ? '下載' : '前往網站' }}</a>
           <span v-else-if="p.status" class="ln-cta">{{ p.status }}</span>
         </nav>
       </div>

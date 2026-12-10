@@ -18,5 +18,7 @@
     "SwiftUI",
     "Node.js",
     "Express"
-  ]
+  ],
+  "website": "https://rookies-baseball.netlify.app",
+  "status": "上線中"
 }

@@ -16,5 +16,7 @@
     "Vue 3",
     "Vite",
     "Chart.js"
-  ]
+  ],
+  "website": "https://bingo-analyzer-tw.netlify.app",
+  "status": "上線中"
 }
