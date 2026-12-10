@@ -1,0 +1,22 @@
+{
+  "slug": "rookies",
+  "order": 4,
+  "title": "Rookies",
+  "platforms": [
+    "iOS",
+    "Web"
+  ],
+  "categories": [
+    "ios",
+    "web"
+  ],
+  "summary": "球隊的棒球數據紀錄，App 和網站都能查球員成績。",
+  "cover": "/images/projects/rookies.png",
+  "coverStyle": "icon",
+  "coverBg": "#ffffff",
+  "tags": [
+    "SwiftUI",
+    "Node.js",
+    "Express"
+  ]
+}

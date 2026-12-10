@@ -1,0 +1,19 @@
+{
+  "slug": "gomuscle",
+  "order": 6,
+  "title": "GoMuscle",
+  "platforms": [
+    "iOS"
+  ],
+  "categories": [
+    "ios"
+  ],
+  "summary": "記錄每天的重訓，掌握訓練強度與成長。",
+  "cover": "/images/projects/gomuscle.jpg",
+  "coverStyle": "icon",
+  "coverBg": "#fff1ec",
+  "tags": [
+    "Swift",
+    "UIKit"
+  ]
+}

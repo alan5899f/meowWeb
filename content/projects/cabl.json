@@ -1,0 +1,23 @@
+{
+  "slug": "cabl",
+  "order": 9,
+  "title": "CABL",
+  "platforms": [
+    "iOS"
+  ],
+  "categories": [
+    "ios"
+  ],
+  "summary": "大專校友棒球聯盟專屬 App，球友查成績更方便。",
+  "cover": "/images/projects/cabl.png",
+  "coverStyle": "icon",
+  "coverBg": "#ffffff",
+  "tags": [
+    "Swift",
+    "UIKit",
+    "RxSwift",
+    "Firebase"
+  ],
+  "appStore": "https://apps.apple.com/tw/app/cabl/id6503161185",
+  "status": "上架中"
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "rebirth",
+  "order": 2,
+  "featured": true,
+  "title": "投胎",
+  "platforms": [
+    "iOS"
+  ],
+  "categories": [
+    "ios"
+  ],
+  "badge": "App Store 參考排名前 7",
+  "tagline": "如果重新投胎，你會降生在世界的哪個角落？",
+  "summary": "如果重新投胎，你會降生在世界的哪個角落？",
+  "cover": "/images/projects/rebirth.jpg",
+  "coverStyle": "cover",
+  "coverBg": "#1b1b1b",
+  "dark": true,
+  "tags": [
+    "Swift",
+    "UIKit"
+  ],
+  "appStore": "https://apps.apple.com/tw/app/%E6%8A%95%E8%83%8E/id6753325342",
+  "status": "上架中"
+}

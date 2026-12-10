@@ -1,0 +1,19 @@
+{
+  "slug": "horse-race",
+  "order": 11,
+  "title": "3D 賽馬場",
+  "platforms": [
+    "Unity"
+  ],
+  "categories": [
+    "other"
+  ],
+  "summary": "第一人稱走進賽馬場，到櫃檯下注、看比賽、自動派彩。",
+  "coverStyle": "text",
+  "coverBg": "#e3efe6",
+  "coverFg": "#1f4d2b",
+  "tags": [
+    "Unity",
+    "C#"
+  ]
+}
