@@ -44,6 +44,8 @@ export default defineNuxtConfig({
   },
 
   nitro: {
+    // 固定用 static：在 Netlify 上 Nuxt 會自動改用 netlify-static 並輸出到 dist/，和 netlify.toml 的 .output/public 對不上
+    preset: 'static',
     // 產生 /about.html 而不是 /about/index.html，Netlify 才會直接回應 /about，不會先 301 到 /about/
     prerender: { crawlLinks: true, routes: ['/', '/rss.xml'], autoSubfolderIndex: false },
   },
