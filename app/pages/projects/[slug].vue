@@ -166,6 +166,7 @@ const sections = [
 .ln-links a:hover { color: var(--text); }
 .ln-cta { background: var(--accent); color: #fff; padding: 6px 14px; border-radius: 980px; white-space: nowrap; }
 .themed .ln-cta { color: #1d1608; font-weight: 600; }
+.themed .btn-primary { color: #1d1608; font-weight: 600; }
 
 .hero { padding: 88px 22px 72px; text-align: center; }
 .hero:has(.hero-cover) { padding-bottom: 0; }

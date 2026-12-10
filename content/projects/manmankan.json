@@ -1,0 +1,118 @@
+{
+  "slug": "manmankan",
+  "order": 2.5,
+  "title": "漫漫看",
+  "platforms": [
+    "iOS",
+    "Web"
+  ],
+  "categories": [
+    "ios",
+    "web"
+  ],
+  "badge": "2026 新上架",
+  "tagline": "每季新番在哪看、幾點更新，一次看懂。",
+  "summary": "台灣新番時間表：依台灣時間排好每週番表，標出各平台上架時間，更新時通知你。",
+  "intro": "把每一季的新番整理成台灣時間的每週番表，告訴你在動畫瘋、Netflix、木棉花等哪個平台看、幾點更新。不用帳號、沒有廣告。",
+  "cover": "/images/projects/manmankan.png",
+  "coverStyle": "icon",
+  "coverBg": "#1d2433",
+  "dark": true,
+  "theme": {
+    "bg": "#141a26",
+    "surface": "#1e2533",
+    "accent": "#fb923c"
+  },
+  "tags": [
+    "Flutter",
+    "Dart",
+    "Node.js",
+    "Netlify Functions"
+  ],
+  "appStore": "https://apps.apple.com/tw/app/%E6%BC%AB%E6%BC%AB%E7%9C%8B/id6829993062",
+  "website": "https://fanbiao-tw.netlify.app",
+  "status": "上架中",
+  "type": "娛樂 App",
+  "role": "獨立開發",
+  "period": "2026.11 – 現在",
+  "problem": "新番一多，總搞不清楚哪部在哪個平台、台灣幾點更新，資訊散在各平台和日本的播出表裡。",
+  "solution": "把每季新番整理成台灣時間的每週番表，有台灣平台就用台灣上架時間，沒有就標日本首播，點一下直接開平台。",
+  "result": "2026 年 11 月上架 App Store，另有網頁版；免費、無廣告、不收集個人資料。",
+  "screenshots": [
+    {
+      "src": "/images/manmankan/1_home.jpg",
+      "alt": "首頁：本季人氣作品與今天更新的番"
+    },
+    {
+      "src": "/images/manmankan/2_list.jpg",
+      "alt": "每週番表：依台灣時間排好週一到週日"
+    },
+    {
+      "src": "/images/manmankan/3_detail.jpg",
+      "alt": "作品介紹：評分、簡介、角色與聲優"
+    },
+    {
+      "src": "/images/manmankan/4_fav.jpg",
+      "alt": "收藏與追番進度"
+    },
+    {
+      "src": "/images/manmankan/5_season.jpg",
+      "alt": "切換任一年、任一季的季表"
+    }
+  ],
+  "features": [
+    {
+      "icon": "timer",
+      "title": "台灣時間番表",
+      "text": "依台灣播出時間排好每週番表，今天要更新什麼一眼就知道。"
+    },
+    {
+      "icon": "grid",
+      "title": "在哪裡看",
+      "text": "標示動畫瘋、Netflix、Disney+、木棉花等平台，可只看台灣有播的。"
+    },
+    {
+      "icon": "heart",
+      "title": "追番提醒",
+      "text": "收藏想追的番，更新前 10 分鐘到 1 小時用通知提醒，不用註冊。"
+    },
+    {
+      "icon": "anon",
+      "title": "離線也能看",
+      "text": "看過的季表和作品資料存在手機上，網路不穩時照樣查。"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Flutter / Dart",
+      "use": "App"
+    },
+    {
+      "name": "flutter_local_notifications",
+      "use": "本機排程提醒"
+    },
+    {
+      "name": "shared_preferences",
+      "use": "收藏與快取"
+    },
+    {
+      "name": "Node.js + Netlify Functions",
+      "use": "番表 API 與網頁版"
+    },
+    {
+      "name": "AniList、bangumi-data、OpenCC",
+      "use": "資料來源與簡繁轉換"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11",
+      "title": "開發 App 與番表 API",
+      "text": "Flutter App 搭配 Node.js 後端，整理 AniList 與 bangumi-data 的資料。"
+    },
+    {
+      "date": "2026-11-08",
+      "title": "上架 App Store"
+    }
+  ]
+}
