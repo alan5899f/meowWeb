@@ -3,12 +3,10 @@
   "order": 2.5,
   "title": "漫漫看",
   "platforms": [
-    "iOS",
-    "Web"
+    "iOS"
   ],
   "categories": [
-    "ios",
-    "web"
+    "ios"
   ],
   "badge": "2026 新上架",
   "tagline": "每季新番在哪看、幾點更新，一次看懂。",
@@ -30,14 +28,13 @@
     "Netlify Functions"
   ],
   "appStore": "https://apps.apple.com/tw/app/%E6%BC%AB%E6%BC%AB%E7%9C%8B/id6829993062",
-  "website": "https://fanbiao-tw.netlify.app",
   "status": "上架中",
   "type": "娛樂 App",
   "role": "獨立開發",
   "period": "2026.11 – 現在",
   "problem": "新番一多，總搞不清楚哪部在哪個平台、台灣幾點更新，資訊散在各平台和日本的播出表裡。",
   "solution": "把每季新番整理成台灣時間的每週番表，有台灣平台就用台灣上架時間，沒有就標日本首播，點一下直接開平台。",
-  "result": "2026 年 11 月上架 App Store，另有網頁版；免費、無廣告、不收集個人資料。",
+  "result": "2026 年 11 月上架 App Store；免費、無廣告、不收集個人資料。",
   "screenshots": [
     {
       "src": "/images/manmankan/1_home.jpg",
@@ -97,7 +94,7 @@
     },
     {
       "name": "Node.js + Netlify Functions",
-      "use": "番表 API 與網頁版"
+      "use": "番表 API"
     },
     {
       "name": "AniList、bangumi-data、OpenCC",
