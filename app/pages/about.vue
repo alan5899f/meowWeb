@@ -8,7 +8,7 @@ useSeoMeta({
 })
 
 const tab = ref<'work' | 'edu'>('work')
-const tabs = [{ id: 'work', label: '工作' }, { id: 'edu', label: '學歷' }] as const
+const tabs = [{ id: 'work', label: '工作' }, { id: 'edu', label: '學歷與證照' }] as const
 </script>
 
 <template>
@@ -56,7 +56,7 @@ const tabs = [{ id: 'work', label: '工作' }, { id: 'edu', label: '學歷' }] a
         <div v-reveal>
           <p class="ball-eyebrow">工作以外</p>
           <h2 class="h-section">球場，是我的<br>第二個辦公室。</h2>
-          <p class="ball-text">因為打球，我做了 CABL、Rookies 和就是棒聯賽的 App。興趣和程式，常常就這樣接在一起。</p>
+          <p class="ball-text">大學時是文化大學棒球校隊，打進大專棒球聯賽一般組四強。因為打球，我做了 CABL、Rookies 和就是棒聯賽的 App，興趣和程式常常就這樣接在一起。</p>
           <NuxtLink to="/projects/cabl" class="ball-link">看 CABL 作品 ›</NuxtLink>
         </div>
         <div class="logos" v-reveal="120">

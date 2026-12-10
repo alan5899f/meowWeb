@@ -8,7 +8,7 @@
   "categories": [
     "ios"
   ],
-  "summary": "[一句話介紹，例如：就是棒聯賽的賽事圖卡製作 App]",
+  "summary": "為就是棒聯賽製作賽後 MVP、SVP 圖卡的 App，依年齡層、地區與球隊套版輸出。",
   "cover": "/images/projects/just-best.png",
   "coverStyle": "icon",
   "coverBg": "#ffffff",
