@@ -1,0 +1,20 @@
+{
+  "slug": "bingo-analyzer",
+  "order": 10,
+  "title": "賓果分析大師",
+  "platforms": [
+    "Web"
+  ],
+  "categories": [
+    "web"
+  ],
+  "summary": "BingoBingo 開獎數據分析：冷熱號、統計圖表與選號推薦。",
+  "coverStyle": "text",
+  "coverBg": "#fff4d6",
+  "coverFg": "#6b4a00",
+  "tags": [
+    "Vue 3",
+    "Vite",
+    "Chart.js"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "just-best",
+  "order": 5,
+  "title": "就是棒聯賽",
+  "platforms": [
+    "iOS"
+  ],
+  "categories": [
+    "ios"
+  ],
+  "summary": "[一句話介紹，例如：就是棒聯賽的賽事圖卡製作 App]",
+  "cover": "/images/projects/just-best.png",
+  "coverStyle": "icon",
+  "coverBg": "#ffffff",
+  "tags": [
+    "Swift",
+    "UIKit"
+  ]
+}

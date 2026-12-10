@@ -1,0 +1,21 @@
+{
+  "slug": "gobusnow",
+  "order": 7,
+  "title": "GoBusNow",
+  "platforms": [
+    "iOS"
+  ],
+  "categories": [
+    "ios"
+  ],
+  "summary": "等公車的時候，還可以順便摸貓。",
+  "cover": "/images/projects/gobusnow.jpg",
+  "coverStyle": "icon",
+  "coverBg": "#ffffff",
+  "tags": [
+    "Swift",
+    "SwiftUI"
+  ],
+  "appStore": "https://apps.apple.com/tw/app/gobusnow/id6468967097",
+  "status": "上架中"
+}

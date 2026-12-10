@@ -1,0 +1,21 @@
+{
+  "slug": "time-up",
+  "order": 8,
+  "title": "Time Up+",
+  "platforms": [
+    "iOS"
+  ],
+  "categories": [
+    "ios"
+  ],
+  "summary": "設定時間，記錄想對自己說的提醒。",
+  "cover": "/images/projects/timeup.png",
+  "coverStyle": "icon",
+  "coverBg": "#ffffff",
+  "tags": [
+    "Swift",
+    "UIKit"
+  ],
+  "appStore": "https://apps.apple.com/tw/app/time-up/id6504772158",
+  "status": "上架中"
+}

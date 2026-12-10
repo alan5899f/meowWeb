@@ -1,0 +1,21 @@
+{
+  "slug": "meow-web",
+  "order": 12,
+  "title": "meow_web",
+  "platforms": [
+    "Web"
+  ],
+  "categories": [
+    "web"
+  ],
+  "summary": "就是你正在看的這個網站。",
+  "coverStyle": "text",
+  "coverBg": "#1d1d1f",
+  "coverFg": "#f5f5f7",
+  "tags": [
+    "Nuxt",
+    "Vue 3",
+    "Netlify"
+  ],
+  "post": "vue-portfolio"
+}

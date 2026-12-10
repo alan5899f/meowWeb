@@ -1,0 +1,131 @@
+{
+  "slug": "spotnote",
+  "order": 3,
+  "title": "Spotnote",
+  "platforms": [
+    "iOS",
+    "Android"
+  ],
+  "categories": [
+    "ios",
+    "android"
+  ],
+  "tagline": "在你所在的地方，留下一句話。",
+  "summary": "在你所在的地方留一句話給附近的人，1 小時後自動消失。",
+  "intro": "打開地圖，就看得到附近 1 公里的人在說什麼。留言 1 小時後自動消失，不用註冊。",
+  "cover": "/images/projects/spotnote.png",
+  "coverStyle": "icon",
+  "coverBg": "#141b26",
+  "dark": true,
+  "theme": {
+    "bg": "#0f1520",
+    "surface": "#1a2230",
+    "accent": "#f5b13d"
+  },
+  "tags": [
+    "SwiftUI",
+    "TCA",
+    "MapKit",
+    "Kotlin",
+    "Jetpack Compose",
+    "OpenAPI",
+    "fastlane"
+  ],
+  "status": "準備上架",
+  "type": "社交 App",
+  "role": "[iOS / Android 開發]",
+  "period": "2026.11 – 現在",
+  "problem": "巷口豆花有芋圓、公園有隻橘貓。這種小事發在社群沒人在意，對剛好在附近的人卻很有用。",
+  "solution": "打開地圖就看到 1 公里內的留言。每則只留 1 小時，剛發的最亮，快到時間會慢慢變淡。",
+  "result": "iOS 與 Android 雙平台同步開發，正在準備上架。",
+  "screenshots": [
+    {
+      "src": "/images/spotnote/01.png",
+      "alt": "在你所在的地方，留下一句話：地圖上顯示附近留言"
+    },
+    {
+      "src": "/images/spotnote/02.png",
+      "alt": "不用帳號，匿名發佈：撰寫留言畫面"
+    },
+    {
+      "src": "/images/spotnote/03.png",
+      "alt": "有同感，就按一下：留言詳細與同感、檢舉"
+    },
+    {
+      "src": "/images/spotnote/04.png",
+      "alt": "1 小時後自動消失：地圖上留言逐漸變淡"
+    },
+    {
+      "src": "/images/spotnote/05.png",
+      "alt": "附近正在發生什麼：留言列表"
+    },
+    {
+      "src": "/images/spotnote/06.png",
+      "alt": "位置模糊到約 150 公尺：引導頁"
+    }
+  ],
+  "features": [
+    {
+      "icon": "anon",
+      "title": "不用帳號",
+      "text": "每天早上 8 點換一個新代號，像是「匿名的綠三角」。"
+    },
+    {
+      "icon": "blur",
+      "title": "位置模糊",
+      "text": "別人看到的位置模糊到約 150 公尺，沒有廣告追蹤。"
+    },
+    {
+      "icon": "timer",
+      "title": "1 小時消失",
+      "text": "留言隨時間慢慢變淡，時間到就從地圖上移除。"
+    },
+    {
+      "icon": "heart",
+      "title": "同感與檢舉",
+      "text": "按一下表示同感；不舒服的內容可以檢舉或隱藏。"
+    }
+  ],
+  "stack": [
+    {
+      "name": "SwiftUI + TCA",
+      "use": "iOS"
+    },
+    {
+      "name": "MapKit",
+      "use": "iOS 地圖"
+    },
+    {
+      "name": "Kotlin + Jetpack Compose（MVI）",
+      "use": "Android"
+    },
+    {
+      "name": "OpenAPI",
+      "use": "API 規格"
+    },
+    {
+      "name": "fastlane",
+      "use": "商店文案與截圖"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-25",
+      "title": "建立 iOS App 與產品規格"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "開始 Android 版",
+      "text": "用 Jetpack Compose + MVI 建立專案骨架。"
+    },
+    {
+      "date": "2026-12",
+      "title": "正式伺服器上線，準備送審",
+      "text": "完成商店截圖、條款與隱私權政策。"
+    },
+    {
+      "date": "[上架日期]",
+      "title": "在 App Store 與 Google Play 上架"
+    }
+  ]
+}
