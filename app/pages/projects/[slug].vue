@@ -70,7 +70,7 @@ const sections = [
       </div>
     </div>
 
-    <section class="hero" :style="!themed && p.coverStyle === 'cover' ? { background: p.coverBg, color: p.dark ? '#f5f5f7' : '#1d1d1f' } : {}">
+    <section class="hero" :class="{ 'on-dark': !themed && p.coverStyle === 'cover' && p.dark }" :style="!themed && p.coverStyle === 'cover' ? { background: p.coverBg, color: p.dark ? '#f5f5f7' : '#1d1d1f' } : {}">
       <img v-if="p.coverStyle === 'icon' && p.cover" v-reveal :src="p.cover" :alt="`${p.title} App 圖示`" class="hero-icon">
       <p class="hero-eyebrow" v-reveal="60">{{ p.platforms.join(' · ') }}<template v-if="p.badge"> · {{ p.badge }}</template></p>
       <h1 class="hero-title" v-reveal="120">{{ p.title }}</h1>
@@ -178,6 +178,8 @@ const sections = [
 .hero-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 32px; }
 .hero:not(:has(.hero-icon)) .btn-primary { background: #1d1d1f; }
 .hero:not(:has(.hero-icon)) .btn-outline { border-color: currentColor; }
+.hero.on-dark .btn-primary { background: #f5f5f7; color: #1d1d1f; }
+.hero.on-dark .btn-outline:hover { background: #f5f5f7; color: #1d1d1f; }
 .hero-cover { width: 100%; max-width: 900px; margin: 48px auto 0; }
 
 .facts { border-block: 1px solid var(--hairline); padding: 40px 0; }

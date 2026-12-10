@@ -9,14 +9,15 @@
     "web"
   ],
   "summary": "BingoBingo 開獎數據分析：冷熱號、統計圖表與選號推薦。",
-  "coverStyle": "text",
-  "coverBg": "#fff4d6",
-  "coverFg": "#6b4a00",
+  "coverStyle": "cover",
+  "coverBg": "#14121f",
   "tags": [
     "Vue 3",
     "Vite",
     "Chart.js"
   ],
   "website": "https://bingo-analyzer-tw.netlify.app",
-  "status": "上線中"
+  "status": "上線中",
+  "cover": "/images/projects/bingo-analyzer.jpg",
+  "dark": true
 }
